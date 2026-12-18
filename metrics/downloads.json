@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:45:52Z",
+  "updated_at": "2026-12-18T07:32:41Z",
   "source_repository": "AkulK08/rinetlab",
   "source_release": "v1.3.0-build013",
   "historical_baseline": 1863,
   "installer_and_zip": {
     "asset_id": 527920450,
     "asset_name": "RINet_Build_013_Scientific_Transparency_Studio_2026-08-24.zip",
-    "raw_download_count": 2254,
-    "lifetime_since_tracking": 40635
+    "raw_download_count": 2255,
+    "lifetime_since_tracking": 40636
   },
   "instant_demo": {
     "asset_id": 527920452,
@@ -16,5 +16,5 @@
     "raw_download_count": 254,
     "lifetime_since_tracking": 791
   },
-  "website_total": 43289
+  "website_total": 43290
 }
