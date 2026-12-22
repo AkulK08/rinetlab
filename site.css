@@ -166,7 +166,7 @@ h1 { margin: 20px 0 22px; font-size: clamp(56px, 6.6vw, 110px); line-height: .88
 .dialog-form > button { min-height: 52px; display: flex; justify-content: space-between; align-items: center; border: 0; padding: 0 17px; background: var(--acid); color: #090b09; font: 700 9px var(--mono); text-transform: uppercase; cursor: pointer; }
 .dialog-form > small { color: #68756f; font: 8px var(--mono); text-transform: uppercase; }
 
-footer { min-height: 150px; display: grid; grid-template-columns: 1fr auto auto; gap: 48px; align-items: center; padding: 0 32px; border-top: 1px solid var(--line); color: #818b87; font: 10px var(--mono); }
+footer { min-height: 150px; display: grid; grid-template-columns: 1fr auto auto auto; gap: 48px; align-items: center; padding: 0 32px; border-top: 1px solid var(--line); color: #818b87; font: 10px var(--mono); }
 
 @media (max-width: 900px) {
   .nav-shell { grid-template-columns: 1fr auto auto; gap: 18px; }
@@ -231,3 +231,5 @@ footer { min-height: 150px; display: grid; grid-template-columns: 1fr auto auto;
 html:not(.js) .hero-quotes, .hero-quotes.is-hidden, .hero-quote.is-dropped { display: none; }
 @media (max-width: 600px) { .hero-quotes { display: none; } }
 .hero-copy h1 + .hero-quotes { margin-top: 0; }
+.footer-testimonials { justify-self: end; color: #2b322f; font: 9px var(--mono); letter-spacing: .04em; text-decoration: none; transition: color .2s ease; }
+.footer-testimonials:hover { color: #6b746f; }
