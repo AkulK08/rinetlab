@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T06:46:32Z",
+  "updated_at": "2026-12-23T14:31:47Z",
   "source_repository": "AkulK08/rinetlab",
   "source_release": "v1.3.0-build013",
   "historical_baseline": 1863,
@@ -13,8 +13,8 @@
   "instant_demo": {
     "asset_id": 527920452,
     "asset_name": "rinet-structure-brief-demo.txt",
-    "raw_download_count": 263,
-    "lifetime_since_tracking": 800
+    "raw_download_count": 264,
+    "lifetime_since_tracking": 801
   },
-  "website_total": 43308
+  "website_total": 43309
 }
